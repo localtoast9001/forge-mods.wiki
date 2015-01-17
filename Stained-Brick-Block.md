@@ -1,5 +1,5 @@
 # Description
-A stained brick block is a block made from the same color [[Stained Brick|Stained Bricks]].
+A stained brick block is a block made from [[Stained Bricks|Stained Brick]] of the same color.
 
 # Recipe
     XX
