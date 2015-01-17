@@ -9,6 +9,7 @@ Brick clay is the mixture of clay and aggregate that is then fired into the fina
     X - clay ball
     Y - dirt block
     Z - sand block
+    OUT - 8 brick clay items.
 
 #Uses
 * brick clay can be _smelted_ into regular bricks.
