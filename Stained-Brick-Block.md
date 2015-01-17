@@ -9,5 +9,5 @@ A stained brick block is a block made from [[Stained Bricks|Stained Brick]] of t
 
 # Uses
 * Basic building block.
-* Can be crafted into [[Stained Brick Stairs]] using the standard stairs recipe.
-* Can be crafted into a [[Stained Brick Slab]] using the standard slab recipe.
+* Can be crafted into [[Stained Brick Block Stairs]] using the standard stairs recipe.
+* Can be crafted into a [[Stained Brick Block Slab]] using the standard slab recipe.
