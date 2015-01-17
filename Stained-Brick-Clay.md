@@ -12,4 +12,4 @@ In the real world, bricks come in many different shades due to additives in the 
     OUT - 8 stained brick clay items of the given color.
 
 # Uses
-* stained brick clay can be _smelted_ into stained bricks.
+* stained brick clay can be _smelted_ into a [[Stained Brick]].
