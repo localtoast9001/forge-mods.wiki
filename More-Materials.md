@@ -14,3 +14,5 @@ Adds more modern/realistic building materials and recipes.
 * [[Stained Brick Block Slab]] - Slabs version of stained brick blocks.
 * [[Wooden Frame]] - a wattle and daub wall inside a timber frame. There is a different type for each type of wood. There are 4 different patterns of frames too.
 * [[Thatched Roofing]] - Instead of using stairs for roofing, this is a thatched roof made from hay.
+* [[Brick Wall]] - Like the cobblestone wall, but with bricks.
+* [[Stained Brick Wall]] - Brick wall using stained bricks.
