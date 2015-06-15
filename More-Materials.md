@@ -16,3 +16,5 @@ Adds more modern/realistic building materials and recipes.
 * [[Thatched Roofing]] - Instead of using stairs for roofing, this is a thatched roof made from hay.
 * [[Brick Wall]] - Like the cobblestone wall, but with bricks.
 * [[Stained Brick Wall]] - Brick wall using stained bricks.
+* [[Hardened Clay Wall]] - Like the cobblestone wall, but with hardened clay.
+* [[Stained Clay Wall]] - Hardened clay walls, stained with different colors.
